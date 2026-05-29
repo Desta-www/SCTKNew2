@@ -12,9 +12,7 @@
     - Jika dashboard dibuka dari http://103.172.204.181, otomatis fetch ke /api/...
 */
  
-const API_BASE = (location.hostname === "localhost" || location.hostname === "127.0.0.1")
-  ? "http://103.172.204.181"
-  : "";
+const API_BASE = "http://103.172.204.181";
  
 const DEFAULT_KEYS_LATEST = [
   "temperature", "humidity", "pressure",
